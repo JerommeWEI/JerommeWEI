@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Wei+Wei.+Optical+Engineer" alt="Hi"/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&size=17&color=0078D7&center=true&vCenter=true&width=700&pause=100000&lines=🔬+Optoelectronics+·+Laser+Technology+·+Precision+Measurement;" alt="Profile Info"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&size=17&color=0078D7&center=true&vCenter=true&pause=100000&lines=🔬+MEMS-FPI+·+Spectral+Imaging+·+Thin-Film+Coatings" alt="Profile Info"/>
   <p>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
-    <strong>Focus on Optical System Design & AI-Assisted Research</strong>
+    <strong>Optical System Design · Computational Spectral Imaging · AI-Assisted Engineering</strong>
   </p>
 
   <p>
@@ -11,40 +11,40 @@
     <code>📍 China</code>
   </p>
 
-<p>
-  <a href="mailto:jerommywei@gmail.com" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/Email-jerommywei%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <a href="https://github.com/JerommeWEI" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/GitHub-JerommeWEI-black?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
+  <p>
+    <a href="mailto:jerommywei@gmail.com" style="text-decoration:none;">
+      <img src="https://img.shields.io/badge/Email-jerommywei%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+    <a href="https://github.com/JerommeWEI" style="text-decoration:none;">
+      <img src="https://img.shields.io/badge/GitHub-JerommeWEI-black?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+    </a>
+  </p>
 </div>
 
-<table style="width:100%;" align="center">
+<table align="center" style="border: none; background: none;">
 <tr>
-<td valign="top" style="width:50%;">
+<td valign="top" style="padding-right: 20px;">
 
 #### 🔬 Professional Skills
+**************************************************************
 
 **Optical Design**
-- ZEMAX · CodeV · LightTools · Tracepro
+- ZEMAX · CodeV · LightTools · TracePro
+
+**Thin-Film & Coatings**
+- Macleod · TFCalc
 
 **Mechanical Design**
 - SolidWorks
-
-**Thin Film Design**
-- Macleod · TFCal
 
 **Programming**
 - Python · MATLAB
 
 </td>
-<td valign="top" style="width:50%;">
+<td valign="top" style="padding-left: 20px;">
 
-#### 🤖 AI Applications
+#### 🤖 AI-Assisted Workflow
+**************************************************************
 
 **AI Agent Development**
 - Agent Skills Design
@@ -66,8 +66,55 @@
 </table>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Laser_Technology-80%25-blue" alt="Laser"/>
-  <img src="https://img.shields.io/badge/Optical_Design-60%25-green" alt="Optical"/>
-  <img src="https://img.shields.io/badge/Mechanical_Design-60%25-yellow" alt="Mechanical"/>
-  <img src="https://img.shields.io/badge/Python-Intermediate-orange" alt="Python"/>
+
+#### 📌 Featured Projects
+
+</div>
+
+<table align="center" style="border: none; background: none;">
+<tr>
+<td valign="top" style="padding-right: 20px;">
+
+**[📝 j-studio-export](https://github.com/JerommeWEI/j-studio-export)**<br/>
+Obsidian plugin: export notes as polished A4 PDFs — Paged.js pagination, cover / TOC / running headers, three typesetting presets.
+
+**[🌈 SpectralCurveTool](https://github.com/JerommeWEI/SpectralCurveTool)**<br/>
+Spectral curve viewer and calibration tool.
+
+**[🎨 Color-Measure](https://github.com/JerommeWEI/Color-Measure)**<br/>
+Optical and colorimetry parameter calculator.
+
+</td>
+<td valign="top" style="padding-left: 20px;">
+
+**[🧰 skills](https://github.com/JerommeWEI/skills)**<br/>
+Agent skills for real engineers — straight from my `.agents` directory.
+
+**[✨ obsidian-beautify](https://github.com/JerommeWEI/obsidian-beautify)**<br/>
+Obsidian beautify pack: Codex-style file browser + Chinese typography CSS.
+
+**[🖱️ Cursor-Type](https://github.com/JerommeWEI/Cursor-Type)**<br/>
+Windows cursor theme (Kimi × Bibata Modern Classic), one-click install.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+#### 📊 GitHub Stats
+
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JerommeWEI&layout=compact&hide_border=true&langs_count=8" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/MEMS--FPI-blue?style=flat-square" alt="MEMS-FPI"/>
+  <img src="https://img.shields.io/badge/Spectral_Imaging-green?style=flat-square" alt="Spectral Imaging"/>
+  <img src="https://img.shields.io/badge/Thin--Film_Coatings-purple?style=flat-square" alt="Thin-Film Coatings"/>
+  <img src="https://img.shields.io/badge/Laser_Technology-red?style=flat-square" alt="Laser Technology"/>
+  <img src="https://img.shields.io/badge/AI_Agents-black?style=flat-square" alt="AI Agents"/>
+  <img src="https://img.shields.io/badge/Python-orange?style=flat-square" alt="Python"/>
 </div>
