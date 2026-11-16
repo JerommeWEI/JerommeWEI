@@ -1,5 +1,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Wei+Wei.+Optical+Engineer" alt="Hi"/>
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=17&color=0078D7&center=true&vCenter=true&pause=100000&lines=%F0%9F%94%AC+MEMS-FPI+%C2%B7+Spectral+Imaging+%C2%B7+Thin-Film+Coatings" alt="Profile Info"/>
   <p>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
