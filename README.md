@@ -108,7 +108,7 @@ Windows cursor theme (Kimi × Bibata Modern Classic), one-click install.
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JerommeWEI&layout=compact&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img src="./profile/top-langs.svg" alt="Top Languages"/>
 </div>
 
 <div align="center">
