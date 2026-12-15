@@ -4,7 +4,7 @@
   <br/>
   <br/>
 
-  <h2>Jerome.Wei · Optical Engineer</h2>
+  <h2><img src="./profile/deepseek-whale.png" width="24" height="24" align="absmiddle" alt="DeepSeek whale"> Jerome.Wei · Optical Engineer</h2>
 
   Optical System Design · Computational Spectral Imaging · Thin-Film Coatings
 
