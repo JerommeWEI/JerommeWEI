@@ -1,4 +1,10 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/ocean-dark.gif"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/ocean-light.gif"/>
+    <img src="./profile/ocean-dark.gif" width="720" alt="ASCII whale sharks swimming in the ocean"/>
+  </picture>
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Wei+Wei.+Optical+Engineer" alt="Hi"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&size=17&color=0078D7&center=true&vCenter=true&width=700&pause=100000&lines=MEMS-FPI+%C2%B7+Spectral+Imaging+%C2%B7+Thin-Film+Coatings" alt="Profile Info"/>
