@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://jerommeWEI.github.io/JerommeWEI/ocean/" title="Open the live ocean"><img src="./profile/ocean-dark.svg" width="720" alt="ASCII whale sharks swimming in the ocean"/></a>
-  <br/>
-  <a href="https://jerommeWEI.github.io/JerommeWEI/ocean/">▶ 实时版 · Live ocean</a>（移动鼠标惊起鱼群，点击溅起水花）
 
-  **Wei Wei · Optical Engineer**
+  <br/>
+
+  <h3>Jerome.Wei · Optical Engineer</h3>
 
   Optical System Design · Computational Spectral Imaging · Thin-Film Coatings
 
