@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./profile/ocean-dark.gif" width="720" alt="ASCII whale sharks swimming in the ocean"/>
+  <a href="https://jerommeWEI.github.io/JerommeWEI/ocean/" title="Open the live ocean"><img src="./profile/ocean-dark.gif" width="720" alt="ASCII whale sharks swimming in the ocean"/></a>
+  <br/>
+  <sub><a href="https://jerommeWEI.github.io/JerommeWEI/ocean/">▶ 实时版 · Live ocean</a>（移动鼠标惊起鱼群，点击溅起水花）</sub>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Wei+Wei.+Optical+Engineer" alt="Hi"/>
   <br/>

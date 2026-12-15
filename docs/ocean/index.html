@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Whale Sharks · Jerome.Wei</title>
+<meta name="description" content="An ASCII aquarium of whale sharks — the live ocean behind Jerome.Wei's GitHub profile.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #000; }
+  body {
+    overflow: hidden;
+    color: #c9d1dc;
+    font-family: ui-sans-serif, system-ui, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* The ocean paints its own black grid; the page is just a window onto it. */
+  #ocean {
+    position: fixed;
+    inset: 0;
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    font-family: "Cascadia Code", "Cascadia Mono", Consolas, ui-monospace, Menlo, monospace;
+    touch-action: manipulation;
+    cursor: crosshair;
+  }
+  .hud {
+    position: fixed;
+    inset: 0 0 auto 0;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 22px;
+    pointer-events: none;
+    font-family: "Cascadia Code", "Cascadia Mono", Consolas, ui-monospace, monospace;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+  .hud a {
+    pointer-events: auto;
+    color: #dfe7f3;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(223, 231, 243, 0.25);
+    padding-bottom: 2px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .hud a:hover { color: #7fd4ff; border-color: rgba(127, 212, 255, 0.6); }
+  .hud .meta { color: #5f6b7a; }
+  .hint {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(160, 190, 230, 0.16);
+    background: rgba(8, 11, 16, 0.55);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    color: #8b98aa;
+    font-size: 12.5px;
+    line-height: 1.4;
+    white-space: nowrap;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+  }
+  .hint.is-hidden { opacity: 0; }
+  .hint b { color: #c9d1dc; font-weight: 500; }
+  .fallback { display: none; }
+  @media (max-width: 560px) {
+    .hud { padding: 14px 16px; font-size: 12px; }
+    .hud .meta { display: none; }
+    .hint { font-size: 11.5px; bottom: 16px; max-width: calc(100vw - 32px); white-space: normal; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hint { transition: none; }
+  }
+</style>
+</head>
+<body>
+<canvas id="ocean" aria-label="ASCII whale sharks swimming in a dark ocean"></canvas>
+
+<div class="hud">
+  <a href="https://github.com/JerommeWEI" rel="noopener">Jerome.Wei&nbsp;↗</a>
+  <span class="meta">ascii-sharks · live ocean</span>
+</div>
+
+<div class="hint" aria-hidden="true"><b>移动鼠标</b> 鱼群四散 &nbsp;·&nbsp; <b>点击</b> 溅起水花</div>
+
+<noscript>
+  <style>
+    .hud, .hint { display: none; }
+    .fallback { display: block; position: fixed; inset: 0; background: #000 url("../../profile/ocean-dark.gif") center / cover no-repeat; }
+  </style>
+  <div class="fallback" role="img" aria-label="ASCII whale sharks swimming in the ocean"></div>
+</noscript>
+
+<script src="./ocean.js" defer></script>
+</body>
+</html>
