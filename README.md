@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/ocean-dark.gif"/>
-    <source media="(prefers-color-scheme: light)" srcset="./profile/ocean-light.gif"/>
-    <img src="./profile/ocean-dark.gif" width="720" alt="ASCII whale sharks swimming in the ocean"/>
-  </picture>
+  <img src="./profile/ocean-dark.gif" width="720" alt="ASCII whale sharks swimming in the ocean"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=Hi,+I'm+Wei+Wei.+Optical+Engineer" alt="Hi"/>
   <br/>
